@@ -1,0 +1,1001 @@
+product_id,product_name,category,brand,cost_price,selling_price
+P0001,Smartphone,Electronics,Philips,2632,3025
+P0002,Mixer,Home & Kitchen,Mamaearth,1699,3133
+P0003,Shoes,Fashion,Penguin,2761,3200
+P0004,Cookware Set,Home & Kitchen,Puma,3603,5577
+P0005,Smart Watch,Electronics,Penguin,4362,5754
+P0006,Smart Watch,Electronics,Boat,2397,3604
+P0007,Biography,Books,Penguin,1448,2719
+P0008,Air Fryer,Home & Kitchen,Nike,3187,3863
+P0009,Data Science Book,Books,Boat,316,1725
+P0010,Mixer,Home & Kitchen,Mamaearth,256,619
+P0011,Jacket,Fashion,Apple,1333,2298
+P0012,Face Wash,Beauty,Philips,2649,2903
+P0013,Perfume,Beauty,Penguin,4289,4958
+P0014,Face Wash,Beauty,Nike,3304,3905
+P0015,SQL Book,Books,Puma,1510,3087
+P0016,Novel,Books,Mamaearth,1881,2126
+P0017,Python Book,Books,Adidas,3730,5300
+P0018,Jacket,Fashion,Puma,509,1612
+P0019,Face Wash,Beauty,Prestige,3489,4731
+P0020,Laptop,Electronics,Mamaearth,278,675
+P0021,Python Book,Books,Boat,737,1053
+P0022,Shoes,Fashion,Philips,3216,4441
+P0023,Mixer,Home & Kitchen,Samsung,918,1572
+P0024,Face Wash,Beauty,Philips,3249,5191
+P0025,Body Lotion,Beauty,Samsung,883,1004
+P0026,Jeans,Fashion,Penguin,4719,6403
+P0027,Perfume,Beauty,Samsung,3343,5077
+P0028,Shoes,Fashion,Mamaearth,2630,2821
+P0029,SQL Book,Books,Mamaearth,1660,2595
+P0030,SQL Book,Books,Philips,1555,2976
+P0031,Python Book,Books,Mamaearth,4744,5205
+P0032,Novel,Books,Penguin,3711,3957
+P0033,Lipstick,Beauty,Boat,1914,2667
+P0034,Cookware Set,Home & Kitchen,Samsung,1263,2489
+P0035,T-Shirt,Fashion,Samsung,974,1811
+P0036,Biography,Books,Philips,2014,2354
+P0037,Biography,Books,Penguin,1560,2392
+P0038,Body Lotion,Beauty,Adidas,2941,4679
+P0039,Smart Watch,Electronics,Penguin,2388,3160
+P0040,Laptop,Electronics,Penguin,4702,5480
+P0041,Lipstick,Beauty,Puma,3232,4803
+P0042,SQL Book,Books,Nike,4527,6156
+P0043,Water Bottle,Home & Kitchen,Mamaearth,3968,5455
+P0044,SQL Book,Books,Puma,4309,5951
+P0045,Python Book,Books,Puma,443,1150
+P0046,Lipstick,Beauty,Boat,4758,5806
+P0047,Jeans,Fashion,Prestige,1672,3078
+P0048,Smart Watch,Electronics,Penguin,988,1582
+P0049,Laptop,Electronics,Adidas,2410,3669
+P0050,T-Shirt,Fashion,Samsung,596,2542
+P0051,Python Book,Books,Adidas,346,999
+P0052,Mixer,Home & Kitchen,Boat,1449,3176
+P0053,Water Bottle,Home & Kitchen,Penguin,1462,2243
+P0054,Smartphone,Electronics,Samsung,4071,4895
+P0055,Python Book,Books,Boat,2678,2923
+P0056,Shampoo,Beauty,Apple,263,1504
+P0057,Face Wash,Beauty,Puma,3012,4543
+P0058,Smart TV,Electronics,Philips,4291,5640
+P0059,Face Wash,Beauty,Nike,4655,5036
+P0060,Jeans,Fashion,Mamaearth,1074,2660
+P0061,Jeans,Fashion,Samsung,4051,4244
+P0062,Perfume,Beauty,Prestige,3249,3928
+P0063,Smart Watch,Electronics,Adidas,3260,3643
+P0064,Vacuum Cleaner,Home & Kitchen,Adidas,3132,3577
+P0065,Perfume,Beauty,Mamaearth,2683,4365
+P0066,Cookware Set,Home & Kitchen,Samsung,2804,3827
+P0067,Smartphone,Electronics,Apple,3310,4995
+P0068,Body Lotion,Beauty,Boat,241,1135
+P0069,Cookware Set,Home & Kitchen,Mamaearth,3251,4695
+P0070,Smart TV,Electronics,Prestige,347,1078
+P0071,Kurta,Fashion,Puma,4053,4652
+P0072,T-Shirt,Fashion,Adidas,4113,5122
+P0073,Body Lotion,Beauty,Philips,3354,4080
+P0074,Smart TV,Electronics,Apple,1707,3662
+P0075,Jeans,Fashion,Apple,2205,2528
+P0076,Smart TV,Electronics,Puma,2079,2440
+P0077,Shoes,Fashion,Adidas,4736,5049
+P0078,Body Lotion,Beauty,Penguin,3542,4136
+P0079,Headphones,Electronics,Mamaearth,2491,3821
+P0080,Kurta,Fashion,Prestige,3974,4981
+P0081,Laptop,Electronics,Penguin,727,1150
+P0082,Lipstick,Beauty,Puma,2705,4557
+P0083,T-Shirt,Fashion,Mamaearth,3045,4502
+P0084,Jeans,Fashion,Samsung,476,753
+P0085,Air Fryer,Home & Kitchen,Puma,2052,3843
+P0086,Shoes,Fashion,Nike,2523,3597
+P0087,Face Wash,Beauty,Penguin,779,884
+P0088,Smart Watch,Electronics,Philips,3763,4137
+P0089,Novel,Books,Penguin,214,1568
+P0090,Mixer,Home & Kitchen,Prestige,2030,3462
+P0091,Smartphone,Electronics,Samsung,3343,5163
+P0092,Shampoo,Beauty,Puma,4158,4407
+P0093,Smartphone,Electronics,Mamaearth,623,1905
+P0094,Perfume,Beauty,Philips,3719,3932
+P0095,Headphones,Electronics,Mamaearth,2249,3685
+P0096,Air Fryer,Home & Kitchen,Mamaearth,838,1702
+P0097,Perfume,Beauty,Puma,4404,6251
+P0098,Face Wash,Beauty,Samsung,1322,2485
+P0099,Smart TV,Electronics,Apple,2427,2790
+P0100,Jacket,Fashion,Apple,3481,5066
+P0101,Laptop,Electronics,Mamaearth,3270,3784
+P0102,Face Wash,Beauty,Samsung,2251,3164
+P0103,Shampoo,Beauty,Philips,3575,4462
+P0104,Shoes,Fashion,Puma,4965,6276
+P0105,Biography,Books,Philips,991,2322
+P0106,Perfume,Beauty,Nike,3931,5195
+P0107,T-Shirt,Fashion,Prestige,4131,5290
+P0108,Air Fryer,Home & Kitchen,Samsung,912,1602
+P0109,Kurta,Fashion,Apple,3891,4353
+P0110,SQL Book,Books,Samsung,3643,4920
+P0111,Biography,Books,Apple,441,1751
+P0112,Data Science Book,Books,Samsung,3700,5620
+P0113,T-Shirt,Fashion,Puma,3222,3682
+P0114,Headphones,Electronics,Nike,3964,5763
+P0115,Cookware Set,Home & Kitchen,Adidas,1816,2292
+P0116,T-Shirt,Fashion,Nike,4502,5398
+P0117,Shampoo,Beauty,Penguin,604,1571
+P0118,Shoes,Fashion,Adidas,1825,3328
+P0119,Air Fryer,Home & Kitchen,Mamaearth,1843,3280
+P0120,Python Book,Books,Samsung,368,1069
+P0121,Perfume,Beauty,Puma,2454,2771
+P0122,Cookware Set,Home & Kitchen,Philips,3569,5426
+P0123,Air Fryer,Home & Kitchen,Puma,343,2313
+P0124,Shoes,Fashion,Penguin,4406,4670
+P0125,Water Bottle,Home & Kitchen,Adidas,3879,4481
+P0126,Shoes,Fashion,Adidas,435,904
+P0127,SQL Book,Books,Philips,2685,3475
+P0128,Jacket,Fashion,Mamaearth,3499,3616
+P0129,Mixer,Home & Kitchen,Apple,2168,4050
+P0130,Biography,Books,Nike,880,1688
+P0131,Face Wash,Beauty,Samsung,5000,6396
+P0132,Data Science Book,Books,Penguin,2028,2175
+P0133,Water Bottle,Home & Kitchen,Mamaearth,1324,3034
+P0134,Laptop,Electronics,Penguin,1183,1710
+P0135,Laptop,Electronics,Samsung,2488,3560
+P0136,Shoes,Fashion,Mamaearth,3441,4074
+P0137,Jacket,Fashion,Penguin,4765,5762
+P0138,Shampoo,Beauty,Boat,3103,3301
+P0139,Smart TV,Electronics,Samsung,3739,5360
+P0140,Water Bottle,Home & Kitchen,Adidas,3850,4297
+P0141,Smart Watch,Electronics,Prestige,3569,4970
+P0142,Data Science Book,Books,Penguin,961,1213
+P0143,Novel,Books,Mamaearth,408,1501
+P0144,Mixer,Home & Kitchen,Apple,2189,3793
+P0145,Shoes,Fashion,Philips,1225,2474
+P0146,Smartphone,Electronics,Boat,2991,3226
+P0147,Smart Watch,Electronics,Nike,4419,5611
+P0148,Novel,Books,Nike,594,1170
+P0149,Jeans,Fashion,Adidas,529,658
+P0150,Smart TV,Electronics,Penguin,3020,4305
+P0151,Shampoo,Beauty,Penguin,3427,4073
+P0152,Smart Watch,Electronics,Samsung,3800,5369
+P0153,Kurta,Fashion,Samsung,2495,2713
+P0154,Python Book,Books,Philips,3831,5018
+P0155,Smart TV,Electronics,Adidas,3746,4841
+P0156,Smart TV,Electronics,Adidas,2933,4737
+P0157,Air Fryer,Home & Kitchen,Apple,1705,3596
+P0158,Laptop,Electronics,Prestige,4930,6699
+P0159,Smart Watch,Electronics,Samsung,4002,4561
+P0160,Smart Watch,Electronics,Apple,522,1604
+P0161,Air Fryer,Home & Kitchen,Philips,3638,5208
+P0162,Smart Watch,Electronics,Puma,1991,2342
+P0163,Python Book,Books,Samsung,4097,5067
+P0164,Laptop,Electronics,Penguin,3173,4488
+P0165,Cookware Set,Home & Kitchen,Philips,2105,3311
+P0166,Smart Watch,Electronics,Adidas,879,2127
+P0167,SQL Book,Books,Apple,1915,2422
+P0168,Face Wash,Beauty,Prestige,1021,2913
+P0169,Shoes,Fashion,Penguin,3782,5227
+P0170,Shampoo,Beauty,Apple,1865,2571
+P0171,Python Book,Books,Nike,2487,3239
+P0172,Jeans,Fashion,Prestige,1524,3348
+P0173,Lipstick,Beauty,Samsung,3138,4126
+P0174,Vacuum Cleaner,Home & Kitchen,Philips,883,1707
+P0175,Shoes,Fashion,Mamaearth,4364,5753
+P0176,T-Shirt,Fashion,Boat,1710,3647
+P0177,Jeans,Fashion,Prestige,467,2065
+P0178,Headphones,Electronics,Nike,3267,4555
+P0179,SQL Book,Books,Puma,3226,3695
+P0180,Kurta,Fashion,Puma,4685,5705
+P0181,Lipstick,Beauty,Apple,3057,3795
+P0182,Data Science Book,Books,Apple,2149,3842
+P0183,Water Bottle,Home & Kitchen,Puma,2437,4244
+P0184,Lipstick,Beauty,Philips,4072,4289
+P0185,Biography,Books,Samsung,1920,2042
+P0186,Lipstick,Beauty,Nike,4758,6357
+P0187,Body Lotion,Beauty,Philips,4218,6128
+P0188,Shampoo,Beauty,Puma,823,1532
+P0189,Perfume,Beauty,Philips,4119,5560
+P0190,Data Science Book,Books,Adidas,3328,4227
+P0191,Jacket,Fashion,Nike,2263,4116
+P0192,Data Science Book,Books,Puma,912,1579
+P0193,Shampoo,Beauty,Apple,2679,3719
+P0194,Vacuum Cleaner,Home & Kitchen,Apple,2535,3586
+P0195,Cookware Set,Home & Kitchen,Apple,2473,4237
+P0196,Perfume,Beauty,Boat,253,447
+P0197,Cookware Set,Home & Kitchen,Samsung,3291,4784
+P0198,Headphones,Electronics,Apple,937,1918
+P0199,Vacuum Cleaner,Home & Kitchen,Penguin,4496,5461
+P0200,Headphones,Electronics,Mamaearth,3883,4330
+P0201,Air Fryer,Home & Kitchen,Apple,2061,3799
+P0202,Smart Watch,Electronics,Puma,1802,3753
+P0203,T-Shirt,Fashion,Adidas,748,2017
+P0204,Novel,Books,Prestige,388,2159
+P0205,Laptop,Electronics,Boat,3343,3920
+P0206,Vacuum Cleaner,Home & Kitchen,Mamaearth,2915,3466
+P0207,Biography,Books,Philips,674,1689
+P0208,Shoes,Fashion,Prestige,2106,3561
+P0209,Body Lotion,Beauty,Nike,3846,5484
+P0210,Water Bottle,Home & Kitchen,Apple,835,2599
+P0211,Smart Watch,Electronics,Samsung,4942,6597
+P0212,Lipstick,Beauty,Boat,3827,4686
+P0213,Smart TV,Electronics,Mamaearth,2104,2581
+P0214,Smartphone,Electronics,Nike,512,1954
+P0215,Jeans,Fashion,Apple,1608,2123
+P0216,Smartphone,Electronics,Samsung,4737,4884
+P0217,Cookware Set,Home & Kitchen,Boat,2062,2388
+P0218,Biography,Books,Boat,2373,4098
+P0219,Headphones,Electronics,Nike,3512,4161
+P0220,Biography,Books,Samsung,2875,3104
+P0221,Python Book,Books,Penguin,418,1218
+P0222,Vacuum Cleaner,Home & Kitchen,Puma,1303,2847
+P0223,Biography,Books,Puma,2154,3776
+P0224,Water Bottle,Home & Kitchen,Boat,1014,2694
+P0225,Water Bottle,Home & Kitchen,Puma,809,1655
+P0226,T-Shirt,Fashion,Puma,1996,2708
+P0227,Shampoo,Beauty,Prestige,2893,4130
+P0228,Smart Watch,Electronics,Apple,4135,4420
+P0229,T-Shirt,Fashion,Penguin,3217,4916
+P0230,Shoes,Fashion,Prestige,941,2797
+P0231,Headphones,Electronics,Adidas,2317,4040
+P0232,Jacket,Fashion,Penguin,2252,3149
+P0233,Shampoo,Beauty,Adidas,2228,2958
+P0234,Lipstick,Beauty,Boat,4945,6865
+P0235,Jacket,Fashion,Puma,1283,2642
+P0236,Smartphone,Electronics,Boat,278,719
+P0237,T-Shirt,Fashion,Adidas,1807,3608
+P0238,Mixer,Home & Kitchen,Philips,4721,5938
+P0239,SQL Book,Books,Prestige,4703,5667
+P0240,Air Fryer,Home & Kitchen,Mamaearth,2034,3891
+P0241,Water Bottle,Home & Kitchen,Prestige,2723,2903
+P0242,Face Wash,Beauty,Penguin,2302,2764
+P0243,Laptop,Electronics,Mamaearth,2267,3284
+P0244,Headphones,Electronics,Mamaearth,3455,4400
+P0245,Jacket,Fashion,Apple,3932,5859
+P0246,Face Wash,Beauty,Adidas,4856,6705
+P0247,Data Science Book,Books,Penguin,1862,3560
+P0248,Python Book,Books,Mamaearth,3416,5037
+P0249,Jeans,Fashion,Puma,2040,2499
+P0250,Vacuum Cleaner,Home & Kitchen,Apple,2208,3620
+P0251,Cookware Set,Home & Kitchen,Philips,783,1923
+P0252,T-Shirt,Fashion,Penguin,4667,4861
+P0253,Jeans,Fashion,Philips,4497,6003
+P0254,Laptop,Electronics,Prestige,4463,6332
+P0255,Air Fryer,Home & Kitchen,Mamaearth,2595,4064
+P0256,Biography,Books,Apple,944,1325
+P0257,T-Shirt,Fashion,Puma,470,2292
+P0258,Face Wash,Beauty,Adidas,730,2637
+P0259,Body Lotion,Beauty,Prestige,749,2498
+P0260,Python Book,Books,Prestige,2963,3285
+P0261,Perfume,Beauty,Apple,3591,4163
+P0262,SQL Book,Books,Samsung,4557,5517
+P0263,Smart Watch,Electronics,Penguin,349,786
+P0264,Data Science Book,Books,Apple,1001,1445
+P0265,Headphones,Electronics,Nike,3359,5220
+P0266,Novel,Books,Philips,2615,3370
+P0267,Biography,Books,Adidas,3190,3902
+P0268,Face Wash,Beauty,Prestige,3894,5052
+P0269,Data Science Book,Books,Mamaearth,3745,5219
+P0270,Cookware Set,Home & Kitchen,Mamaearth,4874,5648
+P0271,Python Book,Books,Penguin,2695,3838
+P0272,Laptop,Electronics,Samsung,3557,3735
+P0273,Water Bottle,Home & Kitchen,Samsung,4493,4692
+P0274,Jacket,Fashion,Philips,3807,5096
+P0275,Python Book,Books,Adidas,4153,5710
+P0276,Face Wash,Beauty,Nike,4557,6051
+P0277,Data Science Book,Books,Mamaearth,1156,2559
+P0278,Mixer,Home & Kitchen,Prestige,4896,5140
+P0279,Laptop,Electronics,Boat,1657,2284
+P0280,Vacuum Cleaner,Home & Kitchen,Penguin,1993,3908
+P0281,Smartphone,Electronics,Nike,2847,4312
+P0282,Mixer,Home & Kitchen,Nike,3047,4950
+P0283,Air Fryer,Home & Kitchen,Samsung,837,2177
+P0284,Python Book,Books,Nike,4247,4545
+P0285,Vacuum Cleaner,Home & Kitchen,Mamaearth,2874,3650
+P0286,Cookware Set,Home & Kitchen,Philips,2185,3208
+P0287,Biography,Books,Nike,1725,2647
+P0288,T-Shirt,Fashion,Penguin,1658,2258
+P0289,Water Bottle,Home & Kitchen,Prestige,4139,6106
+P0290,Biography,Books,Adidas,1368,2161
+P0291,Headphones,Electronics,Mamaearth,283,1208
+P0292,Shampoo,Beauty,Adidas,1252,3085
+P0293,Lipstick,Beauty,Mamaearth,3499,3956
+P0294,Jacket,Fashion,Samsung,2440,3617
+P0295,Headphones,Electronics,Apple,236,1247
+P0296,Biography,Books,Nike,1743,3553
+P0297,SQL Book,Books,Philips,3190,5032
+P0298,Face Wash,Beauty,Philips,1331,2658
+P0299,Headphones,Electronics,Adidas,3061,4664
+P0300,Kurta,Fashion,Philips,1554,3344
+P0301,Smart TV,Electronics,Nike,3090,4657
+P0302,Data Science Book,Books,Penguin,2912,4346
+P0303,Kurta,Fashion,Adidas,1574,3251
+P0304,T-Shirt,Fashion,Mamaearth,3511,5427
+P0305,Shoes,Fashion,Penguin,4818,6618
+P0306,Kurta,Fashion,Adidas,318,1114
+P0307,Headphones,Electronics,Nike,3035,4822
+P0308,Air Fryer,Home & Kitchen,Puma,4654,5310
+P0309,SQL Book,Books,Prestige,1108,2138
+P0310,Jacket,Fashion,Boat,2641,3695
+P0311,Cookware Set,Home & Kitchen,Apple,1500,2706
+P0312,Python Book,Books,Philips,2913,3333
+P0313,Biography,Books,Adidas,1820,2669
+P0314,Air Fryer,Home & Kitchen,Adidas,3494,3685
+P0315,Jeans,Fashion,Philips,952,1710
+P0316,Data Science Book,Books,Prestige,261,689
+P0317,Smart Watch,Electronics,Apple,1508,1842
+P0318,SQL Book,Books,Philips,4190,5839
+P0319,Jacket,Fashion,Samsung,2811,4237
+P0320,Jacket,Fashion,Philips,1097,1345
+P0321,Jacket,Fashion,Prestige,3232,4712
+P0322,Body Lotion,Beauty,Puma,1686,2791
+P0323,T-Shirt,Fashion,Penguin,953,2099
+P0324,SQL Book,Books,Philips,1516,2826
+P0325,Biography,Books,Apple,1190,2008
+P0326,T-Shirt,Fashion,Nike,4376,5844
+P0327,Water Bottle,Home & Kitchen,Philips,627,1708
+P0328,Biography,Books,Prestige,1040,1867
+P0329,SQL Book,Books,Puma,1426,3310
+P0330,Body Lotion,Beauty,Adidas,560,1602
+P0331,Air Fryer,Home & Kitchen,Nike,637,2373
+P0332,Water Bottle,Home & Kitchen,Apple,3229,4560
+P0333,Jacket,Fashion,Apple,2257,3574
+P0334,Lipstick,Beauty,Samsung,2478,2836
+P0335,Lipstick,Beauty,Apple,3909,5615
+P0336,Novel,Books,Philips,624,1479
+P0337,Mixer,Home & Kitchen,Nike,2985,4256
+P0338,Jacket,Fashion,Nike,2518,4221
+P0339,Cookware Set,Home & Kitchen,Penguin,4587,5485
+P0340,T-Shirt,Fashion,Mamaearth,2657,4639
+P0341,Vacuum Cleaner,Home & Kitchen,Philips,234,2012
+P0342,Data Science Book,Books,Nike,2176,4080
+P0343,Mixer,Home & Kitchen,Philips,2760,4746
+P0344,Mixer,Home & Kitchen,Puma,3131,4745
+P0345,Python Book,Books,Philips,3558,5404
+P0346,Smart TV,Electronics,Boat,3859,5382
+P0347,Laptop,Electronics,Puma,2032,3446
+P0348,Air Fryer,Home & Kitchen,Samsung,564,1260
+P0349,Shoes,Fashion,Samsung,3017,4898
+P0350,Smart Watch,Electronics,Puma,2670,4424
+P0351,Face Wash,Beauty,Puma,3234,4489
+P0352,Water Bottle,Home & Kitchen,Samsung,4737,5369
+P0353,Shoes,Fashion,Boat,4399,5718
+P0354,Mixer,Home & Kitchen,Adidas,1880,3046
+P0355,Smartphone,Electronics,Puma,4306,6218
+P0356,Mixer,Home & Kitchen,Penguin,2858,4169
+P0357,Shampoo,Beauty,Apple,3248,5013
+P0358,Shampoo,Beauty,Nike,1988,3622
+P0359,Body Lotion,Beauty,Boat,933,2219
+P0360,Jacket,Fashion,Nike,3484,4007
+P0361,T-Shirt,Fashion,Prestige,2507,4044
+P0362,Data Science Book,Books,Samsung,2512,3309
+P0363,Lipstick,Beauty,Mamaearth,2857,3322
+P0364,Jeans,Fashion,Prestige,2150,2281
+P0365,Python Book,Books,Adidas,2944,4563
+P0366,Laptop,Electronics,Penguin,2018,3254
+P0367,Lipstick,Beauty,Apple,1075,1944
+P0368,Smart Watch,Electronics,Apple,4317,4816
+P0369,Cookware Set,Home & Kitchen,Boat,790,2100
+P0370,Shampoo,Beauty,Boat,3294,3824
+P0371,Vacuum Cleaner,Home & Kitchen,Penguin,2093,3128
+P0372,Smartphone,Electronics,Mamaearth,2569,4382
+P0373,Smartphone,Electronics,Adidas,4775,4942
+P0374,Cookware Set,Home & Kitchen,Mamaearth,4632,5630
+P0375,Shampoo,Beauty,Prestige,3036,4065
+P0376,Jeans,Fashion,Puma,4526,6521
+P0377,Smartphone,Electronics,Puma,4017,4201
+P0378,T-Shirt,Fashion,Puma,2594,3862
+P0379,Biography,Books,Adidas,2833,4126
+P0380,Laptop,Electronics,Apple,3033,4434
+P0381,Smartphone,Electronics,Samsung,2621,4616
+P0382,Kurta,Fashion,Prestige,4560,4801
+P0383,Shampoo,Beauty,Boat,1200,1646
+P0384,Perfume,Beauty,Prestige,4533,4778
+P0385,Cookware Set,Home & Kitchen,Adidas,4895,6435
+P0386,Shampoo,Beauty,Puma,1015,1786
+P0387,Smartphone,Electronics,Puma,4730,5795
+P0388,Smart TV,Electronics,Adidas,4860,5693
+P0389,Smartphone,Electronics,Philips,3557,5526
+P0390,Kurta,Fashion,Apple,1747,2739
+P0391,Jacket,Fashion,Adidas,903,1363
+P0392,SQL Book,Books,Penguin,1627,1747
+P0393,Kurta,Fashion,Prestige,3296,5115
+P0394,Mixer,Home & Kitchen,Nike,4740,5206
+P0395,Body Lotion,Beauty,Philips,2957,3651
+P0396,Smart Watch,Electronics,Nike,1762,3106
+P0397,Cookware Set,Home & Kitchen,Apple,4153,5938
+P0398,Biography,Books,Penguin,3874,4140
+P0399,Vacuum Cleaner,Home & Kitchen,Penguin,4573,6295
+P0400,Face Wash,Beauty,Boat,2739,3552
+P0401,Python Book,Books,Nike,1700,2601
+P0402,Vacuum Cleaner,Home & Kitchen,Mamaearth,992,2796
+P0403,Mixer,Home & Kitchen,Mamaearth,2970,4595
+P0404,Smart TV,Electronics,Puma,2336,3521
+P0405,Mixer,Home & Kitchen,Penguin,2888,4098
+P0406,Perfume,Beauty,Mamaearth,4127,5931
+P0407,Shoes,Fashion,Puma,4095,5043
+P0408,Smartphone,Electronics,Philips,3100,4331
+P0409,Jacket,Fashion,Prestige,4563,5588
+P0410,Mixer,Home & Kitchen,Mamaearth,3028,4254
+P0411,Laptop,Electronics,Puma,2296,3826
+P0412,Jeans,Fashion,Boat,298,947
+P0413,Laptop,Electronics,Samsung,4030,5975
+P0414,Python Book,Books,Philips,1737,2696
+P0415,Kurta,Fashion,Apple,4606,5529
+P0416,Perfume,Beauty,Philips,3650,5203
+P0417,Novel,Books,Adidas,3612,4621
+P0418,T-Shirt,Fashion,Penguin,2354,4262
+P0419,Air Fryer,Home & Kitchen,Penguin,918,1282
+P0420,T-Shirt,Fashion,Penguin,3891,5440
+P0421,T-Shirt,Fashion,Boat,4586,4956
+P0422,Novel,Books,Prestige,1501,2145
+P0423,Smart Watch,Electronics,Apple,3414,3775
+P0424,Shampoo,Beauty,Philips,521,624
+P0425,Air Fryer,Home & Kitchen,Nike,681,1319
+P0426,Cookware Set,Home & Kitchen,Philips,1660,2337
+P0427,Smart Watch,Electronics,Mamaearth,1583,3346
+P0428,Headphones,Electronics,Puma,995,2452
+P0429,Smartphone,Electronics,Philips,1816,2698
+P0430,Jeans,Fashion,Prestige,4464,6383
+P0431,Air Fryer,Home & Kitchen,Apple,2760,4721
+P0432,Smartphone,Electronics,Prestige,3488,4123
+P0433,Biography,Books,Mamaearth,964,1214
+P0434,Kurta,Fashion,Apple,1814,2640
+P0435,Data Science Book,Books,Prestige,4649,6277
+P0436,Kurta,Fashion,Philips,3761,4247
+P0437,Novel,Books,Adidas,1610,2323
+P0438,Jeans,Fashion,Boat,3043,4972
+P0439,T-Shirt,Fashion,Boat,869,2694
+P0440,Cookware Set,Home & Kitchen,Samsung,372,1232
+P0441,Data Science Book,Books,Penguin,2059,3569
+P0442,Perfume,Beauty,Philips,1458,2954
+P0443,Body Lotion,Beauty,Samsung,480,1103
+P0444,Laptop,Electronics,Samsung,2256,3828
+P0445,Shampoo,Beauty,Prestige,1182,2929
+P0446,Smart Watch,Electronics,Adidas,1090,2901
+P0447,Body Lotion,Beauty,Nike,3154,4349
+P0448,Shampoo,Beauty,Adidas,2890,4483
+P0449,Vacuum Cleaner,Home & Kitchen,Boat,3856,4257
+P0450,Cookware Set,Home & Kitchen,Nike,1568,3231
+P0451,Body Lotion,Beauty,Samsung,1796,1925
+P0452,Cookware Set,Home & Kitchen,Boat,2712,4171
+P0453,Mixer,Home & Kitchen,Samsung,2550,3426
+P0454,Smart Watch,Electronics,Samsung,4054,5354
+P0455,Biography,Books,Nike,3350,3467
+P0456,Air Fryer,Home & Kitchen,Nike,555,957
+P0457,SQL Book,Books,Boat,1105,1446
+P0458,T-Shirt,Fashion,Samsung,1908,2123
+P0459,Vacuum Cleaner,Home & Kitchen,Boat,3168,3712
+P0460,T-Shirt,Fashion,Penguin,1052,2690
+P0461,Jeans,Fashion,Samsung,1645,2892
+P0462,Kurta,Fashion,Mamaearth,1670,2211
+P0463,Vacuum Cleaner,Home & Kitchen,Nike,4109,5781
+P0464,Smart Watch,Electronics,Prestige,4227,4748
+P0465,Face Wash,Beauty,Mamaearth,4639,6292
+P0466,Smartphone,Electronics,Mamaearth,3648,5239
+P0467,Shampoo,Beauty,Adidas,2178,2588
+P0468,Mixer,Home & Kitchen,Nike,1161,1613
+P0469,Shampoo,Beauty,Adidas,4321,5907
+P0470,Perfume,Beauty,Prestige,4839,6461
+P0471,Biography,Books,Mamaearth,1810,2347
+P0472,Data Science Book,Books,Prestige,878,2736
+P0473,Smart Watch,Electronics,Philips,1245,2485
+P0474,SQL Book,Books,Penguin,1735,3160
+P0475,T-Shirt,Fashion,Mamaearth,3563,5158
+P0476,Headphones,Electronics,Boat,4309,5362
+P0477,Biography,Books,Puma,3270,3540
+P0478,Novel,Books,Boat,1569,1704
+P0479,Laptop,Electronics,Mamaearth,1458,1657
+P0480,Mixer,Home & Kitchen,Adidas,2839,4199
+P0481,Mixer,Home & Kitchen,Apple,3380,4627
+P0482,Biography,Books,Mamaearth,2751,2913
+P0483,Jeans,Fashion,Boat,1888,3643
+P0484,Python Book,Books,Mamaearth,555,2097
+P0485,Shoes,Fashion,Apple,3568,4356
+P0486,Lipstick,Beauty,Puma,1271,1993
+P0487,Data Science Book,Books,Apple,1212,2330
+P0488,Perfume,Beauty,Samsung,2810,4281
+P0489,Vacuum Cleaner,Home & Kitchen,Philips,2965,4500
+P0490,Laptop,Electronics,Nike,2579,3157
+P0491,Vacuum Cleaner,Home & Kitchen,Penguin,1440,2153
+P0492,T-Shirt,Fashion,Philips,1494,1705
+P0493,Lipstick,Beauty,Apple,3787,3963
+P0494,Headphones,Electronics,Samsung,1415,1697
+P0495,T-Shirt,Fashion,Adidas,2201,3313
+P0496,Cookware Set,Home & Kitchen,Boat,596,2062
+P0497,Data Science Book,Books,Penguin,1186,1587
+P0498,Body Lotion,Beauty,Philips,2085,3772
+P0499,Water Bottle,Home & Kitchen,Prestige,4703,6063
+P0500,Shampoo,Beauty,Adidas,1285,1894
+P0501,Cookware Set,Home & Kitchen,Mamaearth,1804,2744
+P0502,Body Lotion,Beauty,Nike,3959,5945
+P0503,Python Book,Books,Nike,4331,6075
+P0504,Smart Watch,Electronics,Samsung,4893,5841
+P0505,T-Shirt,Fashion,Samsung,693,1632
+P0506,Smart TV,Electronics,Boat,2003,3642
+P0507,Novel,Books,Samsung,4911,5035
+P0508,Shampoo,Beauty,Boat,4065,5016
+P0509,Water Bottle,Home & Kitchen,Boat,1544,3203
+P0510,Biography,Books,Nike,1159,1719
+P0511,Face Wash,Beauty,Philips,2385,3961
+P0512,Mixer,Home & Kitchen,Boat,1220,1539
+P0513,Smart TV,Electronics,Prestige,410,2266
+P0514,Laptop,Electronics,Puma,3026,3924
+P0515,Shoes,Fashion,Puma,341,904
+P0516,Smart TV,Electronics,Apple,2482,3866
+P0517,Water Bottle,Home & Kitchen,Nike,482,1191
+P0518,Python Book,Books,Samsung,2330,2807
+P0519,Lipstick,Beauty,Apple,3506,5084
+P0520,Kurta,Fashion,Samsung,2964,3709
+P0521,Mixer,Home & Kitchen,Boat,1764,2199
+P0522,Headphones,Electronics,Nike,4486,5250
+P0523,Data Science Book,Books,Prestige,1735,2038
+P0524,Lipstick,Beauty,Nike,3707,4405
+P0525,Python Book,Books,Prestige,471,1428
+P0526,Jeans,Fashion,Prestige,3217,4651
+P0527,Smart TV,Electronics,Adidas,2075,2459
+P0528,Shoes,Fashion,Nike,4499,4635
+P0529,SQL Book,Books,Apple,2151,2647
+P0530,Headphones,Electronics,Philips,1298,2452
+P0531,T-Shirt,Fashion,Penguin,4944,6321
+P0532,Novel,Books,Adidas,2514,4131
+P0533,Smart TV,Electronics,Penguin,480,2286
+P0534,Mixer,Home & Kitchen,Puma,3126,4499
+P0535,Perfume,Beauty,Adidas,1627,2286
+P0536,Shoes,Fashion,Boat,2428,4154
+P0537,Smart TV,Electronics,Penguin,3204,4097
+P0538,Air Fryer,Home & Kitchen,Apple,2038,2854
+P0539,T-Shirt,Fashion,Prestige,2256,3999
+P0540,Smartphone,Electronics,Apple,2894,4570
+P0541,Biography,Books,Nike,3684,4980
+P0542,Kurta,Fashion,Mamaearth,4013,5684
+P0543,Lipstick,Beauty,Penguin,4718,5583
+P0544,Jacket,Fashion,Mamaearth,1696,3286
+P0545,T-Shirt,Fashion,Penguin,3343,3984
+P0546,Cookware Set,Home & Kitchen,Boat,4876,6289
+P0547,Smart Watch,Electronics,Philips,4528,6010
+P0548,Face Wash,Beauty,Samsung,4680,5094
+P0549,Jeans,Fashion,Samsung,2765,4321
+P0550,Face Wash,Beauty,Philips,1384,2408
+P0551,Data Science Book,Books,Boat,2217,3694
+P0552,Smartphone,Electronics,Nike,1508,3100
+P0553,Biography,Books,Mamaearth,1552,3197
+P0554,SQL Book,Books,Adidas,1525,3253
+P0555,Biography,Books,Adidas,4364,6153
+P0556,Perfume,Beauty,Boat,253,1149
+P0557,Water Bottle,Home & Kitchen,Samsung,4159,5392
+P0558,Mixer,Home & Kitchen,Samsung,2287,2598
+P0559,Shoes,Fashion,Apple,1086,2898
+P0560,Water Bottle,Home & Kitchen,Philips,4189,4336
+P0561,Vacuum Cleaner,Home & Kitchen,Nike,4823,4942
+P0562,Vacuum Cleaner,Home & Kitchen,Samsung,2682,4236
+P0563,Shampoo,Beauty,Samsung,2129,3794
+P0564,Biography,Books,Puma,2244,3111
+P0565,Face Wash,Beauty,Prestige,2998,4438
+P0566,Smartphone,Electronics,Boat,1161,1958
+P0567,Kurta,Fashion,Apple,2537,2752
+P0568,SQL Book,Books,Nike,1910,3390
+P0569,Headphones,Electronics,Boat,1359,1763
+P0570,Jacket,Fashion,Nike,2439,4264
+P0571,Smart TV,Electronics,Samsung,4599,6295
+P0572,Jeans,Fashion,Apple,4018,4355
+P0573,Smartphone,Electronics,Penguin,3787,5540
+P0574,Novel,Books,Samsung,4413,4617
+P0575,Shampoo,Beauty,Penguin,1463,2138
+P0576,Data Science Book,Books,Nike,1552,1756
+P0577,Biography,Books,Penguin,584,1456
+P0578,Face Wash,Beauty,Apple,2073,2770
+P0579,Water Bottle,Home & Kitchen,Apple,2974,3123
+P0580,Headphones,Electronics,Philips,2633,4509
+P0581,Perfume,Beauty,Adidas,937,1712
+P0582,Cookware Set,Home & Kitchen,Nike,1325,2970
+P0583,Laptop,Electronics,Mamaearth,4723,6553
+P0584,Data Science Book,Books,Penguin,3783,5039
+P0585,Face Wash,Beauty,Mamaearth,1620,3513
+P0586,Perfume,Beauty,Penguin,4004,5205
+P0587,Shoes,Fashion,Nike,1735,2545
+P0588,Air Fryer,Home & Kitchen,Apple,1009,2707
+P0589,Air Fryer,Home & Kitchen,Philips,3218,3402
+P0590,Smartphone,Electronics,Prestige,1219,2027
+P0591,Smart TV,Electronics,Mamaearth,1906,3493
+P0592,Laptop,Electronics,Adidas,3607,5285
+P0593,Jeans,Fashion,Puma,4235,5967
+P0594,SQL Book,Books,Puma,3073,3466
+P0595,Smart TV,Electronics,Boat,654,1029
+P0596,Mixer,Home & Kitchen,Samsung,2327,2636
+P0597,Python Book,Books,Philips,1802,2388
+P0598,Jacket,Fashion,Mamaearth,3212,4408
+P0599,Lipstick,Beauty,Penguin,4631,4844
+P0600,Body Lotion,Beauty,Apple,1279,2289
+P0601,Shoes,Fashion,Prestige,4088,5741
+P0602,SQL Book,Books,Samsung,446,1222
+P0603,Data Science Book,Books,Samsung,1684,2952
+P0604,Vacuum Cleaner,Home & Kitchen,Philips,3747,4773
+P0605,Perfume,Beauty,Adidas,936,1692
+P0606,Smart Watch,Electronics,Nike,4703,6498
+P0607,Water Bottle,Home & Kitchen,Prestige,2556,3003
+P0608,Shoes,Fashion,Adidas,4612,5882
+P0609,Cookware Set,Home & Kitchen,Boat,4170,4523
+P0610,Shampoo,Beauty,Adidas,3952,5796
+P0611,Lipstick,Beauty,Samsung,544,1802
+P0612,Cookware Set,Home & Kitchen,Nike,4345,5394
+P0613,Biography,Books,Philips,3567,4421
+P0614,Kurta,Fashion,Apple,486,824
+P0615,Cookware Set,Home & Kitchen,Boat,671,2174
+P0616,Water Bottle,Home & Kitchen,Adidas,2297,2724
+P0617,Smartphone,Electronics,Apple,4267,4448
+P0618,Vacuum Cleaner,Home & Kitchen,Apple,4728,5274
+P0619,Perfume,Beauty,Penguin,2465,3544
+P0620,Smart TV,Electronics,Nike,4242,5103
+P0621,Body Lotion,Beauty,Adidas,885,1789
+P0622,Lipstick,Beauty,Mamaearth,3476,3630
+P0623,Shoes,Fashion,Puma,3168,3590
+P0624,Shampoo,Beauty,Apple,2604,3923
+P0625,Shampoo,Beauty,Nike,1489,2220
+P0626,Smart TV,Electronics,Philips,2337,3956
+P0627,T-Shirt,Fashion,Penguin,202,384
+P0628,Mixer,Home & Kitchen,Philips,4029,5426
+P0629,Jacket,Fashion,Boat,3609,4121
+P0630,Body Lotion,Beauty,Philips,1112,1545
+P0631,Face Wash,Beauty,Nike,2220,3905
+P0632,Cookware Set,Home & Kitchen,Penguin,3846,4589
+P0633,Biography,Books,Prestige,2562,3008
+P0634,Smartphone,Electronics,Penguin,2780,3110
+P0635,Face Wash,Beauty,Penguin,2831,3321
+P0636,Cookware Set,Home & Kitchen,Philips,4478,5110
+P0637,Biography,Books,Adidas,341,1357
+P0638,Perfume,Beauty,Boat,4926,5504
+P0639,Mixer,Home & Kitchen,Boat,1481,3241
+P0640,Shampoo,Beauty,Nike,4005,5336
+P0641,Jeans,Fashion,Prestige,3707,4554
+P0642,Jacket,Fashion,Puma,2634,4487
+P0643,Jacket,Fashion,Mamaearth,4537,5056
+P0644,Cookware Set,Home & Kitchen,Prestige,3578,5484
+P0645,Mixer,Home & Kitchen,Boat,1641,3181
+P0646,T-Shirt,Fashion,Prestige,1754,2018
+P0647,Jacket,Fashion,Samsung,4544,5279
+P0648,Mixer,Home & Kitchen,Penguin,2021,3325
+P0649,Vacuum Cleaner,Home & Kitchen,Apple,4517,5467
+P0650,T-Shirt,Fashion,Prestige,1545,3167
+P0651,T-Shirt,Fashion,Nike,2765,3052
+P0652,Vacuum Cleaner,Home & Kitchen,Nike,4520,5831
+P0653,SQL Book,Books,Prestige,4951,6292
+P0654,Smart Watch,Electronics,Puma,4514,6441
+P0655,Laptop,Electronics,Prestige,1501,3166
+P0656,Perfume,Beauty,Apple,3685,5016
+P0657,Biography,Books,Adidas,4661,5289
+P0658,Vacuum Cleaner,Home & Kitchen,Penguin,3916,4276
+P0659,Air Fryer,Home & Kitchen,Boat,3249,3510
+P0660,Water Bottle,Home & Kitchen,Adidas,927,1401
+P0661,Smartphone,Electronics,Prestige,4605,6168
+P0662,Kurta,Fashion,Puma,2028,2334
+P0663,Air Fryer,Home & Kitchen,Boat,4957,5961
+P0664,Python Book,Books,Nike,1491,2701
+P0665,Mixer,Home & Kitchen,Prestige,3165,4675
+P0666,Shoes,Fashion,Apple,1749,3624
+P0667,Cookware Set,Home & Kitchen,Samsung,1687,2089
+P0668,Kurta,Fashion,Penguin,2833,4210
+P0669,Air Fryer,Home & Kitchen,Philips,4988,5338
+P0670,Perfume,Beauty,Prestige,4823,5531
+P0671,Shoes,Fashion,Prestige,260,1078
+P0672,Face Wash,Beauty,Samsung,2885,3250
+P0673,Kurta,Fashion,Mamaearth,2118,3827
+P0674,Jacket,Fashion,Mamaearth,4616,6085
+P0675,Body Lotion,Beauty,Apple,1637,2908
+P0676,Air Fryer,Home & Kitchen,Boat,3060,5050
+P0677,Smart Watch,Electronics,Philips,278,1191
+P0678,Smartphone,Electronics,Prestige,3162,4166
+P0679,Body Lotion,Beauty,Prestige,1977,2380
+P0680,Headphones,Electronics,Nike,4452,4999
+P0681,Jacket,Fashion,Philips,2191,2794
+P0682,Kurta,Fashion,Penguin,2389,2754
+P0683,Air Fryer,Home & Kitchen,Philips,381,589
+P0684,Smart TV,Electronics,Adidas,426,2339
+P0685,Laptop,Electronics,Penguin,1441,2721
+P0686,Body Lotion,Beauty,Puma,1435,2259
+P0687,Shoes,Fashion,Penguin,2617,3378
+P0688,T-Shirt,Fashion,Puma,259,1794
+P0689,Shampoo,Beauty,Prestige,1300,2631
+P0690,Data Science Book,Books,Prestige,4695,6181
+P0691,Kurta,Fashion,Philips,1934,3307
+P0692,Data Science Book,Books,Puma,4495,6219
+P0693,Jeans,Fashion,Penguin,4140,5099
+P0694,Shoes,Fashion,Puma,2469,3624
+P0695,Mixer,Home & Kitchen,Mamaearth,1839,2340
+P0696,Jeans,Fashion,Prestige,2943,3638
+P0697,Mixer,Home & Kitchen,Mamaearth,4505,5083
+P0698,Jeans,Fashion,Samsung,3992,4104
+P0699,Shoes,Fashion,Philips,4749,5461
+P0700,Water Bottle,Home & Kitchen,Philips,4612,5736
+P0701,Novel,Books,Adidas,983,1768
+P0702,Jeans,Fashion,Apple,276,1104
+P0703,Data Science Book,Books,Mamaearth,3398,4340
+P0704,Python Book,Books,Philips,876,2035
+P0705,Headphones,Electronics,Penguin,622,1475
+P0706,Kurta,Fashion,Samsung,1600,2122
+P0707,Cookware Set,Home & Kitchen,Philips,366,945
+P0708,Perfume,Beauty,Samsung,3501,3903
+P0709,Smart TV,Electronics,Apple,4341,4711
+P0710,Lipstick,Beauty,Puma,472,687
+P0711,Kurta,Fashion,Mamaearth,2388,3274
+P0712,Perfume,Beauty,Samsung,3454,5208
+P0713,Shampoo,Beauty,Prestige,4870,5134
+P0714,Laptop,Electronics,Puma,1251,1904
+P0715,Air Fryer,Home & Kitchen,Samsung,2885,3210
+P0716,Air Fryer,Home & Kitchen,Adidas,1723,3704
+P0717,Vacuum Cleaner,Home & Kitchen,Mamaearth,4238,5767
+P0718,Vacuum Cleaner,Home & Kitchen,Penguin,1079,2837
+P0719,Shoes,Fashion,Penguin,772,1636
+P0720,Data Science Book,Books,Philips,2902,3010
+P0721,Lipstick,Beauty,Adidas,3283,4467
+P0722,Air Fryer,Home & Kitchen,Boat,2376,3320
+P0723,Face Wash,Beauty,Philips,2433,3786
+P0724,Smart TV,Electronics,Boat,4141,5535
+P0725,Jacket,Fashion,Prestige,1774,2194
+P0726,Smartphone,Electronics,Nike,4084,4894
+P0727,SQL Book,Books,Samsung,426,542
+P0728,Shampoo,Beauty,Samsung,730,1844
+P0729,Perfume,Beauty,Apple,245,435
+P0730,Jacket,Fashion,Philips,3154,3310
+P0731,Smart TV,Electronics,Adidas,1947,3023
+P0732,Shoes,Fashion,Apple,475,2471
+P0733,Biography,Books,Adidas,938,2259
+P0734,Jeans,Fashion,Puma,1306,2144
+P0735,Laptop,Electronics,Apple,2201,2336
+P0736,Jeans,Fashion,Nike,1208,2534
+P0737,Smart Watch,Electronics,Puma,4050,5210
+P0738,Novel,Books,Puma,2801,3386
+P0739,T-Shirt,Fashion,Adidas,649,1143
+P0740,Shoes,Fashion,Nike,1828,3744
+P0741,Jeans,Fashion,Nike,4322,4440
+P0742,Headphones,Electronics,Mamaearth,3783,5336
+P0743,Cookware Set,Home & Kitchen,Philips,3986,5224
+P0744,Shampoo,Beauty,Puma,1236,2688
+P0745,Shoes,Fashion,Prestige,3490,4415
+P0746,Jacket,Fashion,Samsung,969,2001
+P0747,Data Science Book,Books,Mamaearth,2212,2403
+P0748,Perfume,Beauty,Prestige,1608,2284
+P0749,Smartphone,Electronics,Mamaearth,720,1135
+P0750,Vacuum Cleaner,Home & Kitchen,Samsung,1996,3911
+P0751,Jacket,Fashion,Penguin,4370,4542
+P0752,Headphones,Electronics,Adidas,4320,6240
+P0753,SQL Book,Books,Adidas,1361,2578
+P0754,Kurta,Fashion,Philips,3139,3673
+P0755,Mixer,Home & Kitchen,Penguin,3880,5490
+P0756,Smart TV,Electronics,Mamaearth,748,2660
+P0757,Data Science Book,Books,Apple,1367,2168
+P0758,Python Book,Books,Puma,4653,6502
+P0759,Novel,Books,Prestige,3884,4117
+P0760,Vacuum Cleaner,Home & Kitchen,Samsung,2147,3189
+P0761,T-Shirt,Fashion,Mamaearth,4163,4892
+P0762,Body Lotion,Beauty,Samsung,2439,2551
+P0763,Air Fryer,Home & Kitchen,Mamaearth,2391,3146
+P0764,Air Fryer,Home & Kitchen,Adidas,688,2373
+P0765,T-Shirt,Fashion,Apple,2344,3279
+P0766,Shampoo,Beauty,Adidas,4696,5118
+P0767,Cookware Set,Home & Kitchen,Mamaearth,3391,4796
+P0768,Jeans,Fashion,Mamaearth,885,2013
+P0769,T-Shirt,Fashion,Apple,1145,2496
+P0770,Perfume,Beauty,Prestige,1513,1989
+P0771,Headphones,Electronics,Mamaearth,1726,3297
+P0772,Jacket,Fashion,Boat,895,1622
+P0773,Shoes,Fashion,Penguin,3320,4451
+P0774,Lipstick,Beauty,Adidas,3925,4620
+P0775,Vacuum Cleaner,Home & Kitchen,Philips,3767,5657
+P0776,Mixer,Home & Kitchen,Philips,3123,5058
+P0777,Laptop,Electronics,Prestige,926,1839
+P0778,Kurta,Fashion,Puma,4933,5963
+P0779,T-Shirt,Fashion,Samsung,923,1166
+P0780,Data Science Book,Books,Penguin,2271,3373
+P0781,Mixer,Home & Kitchen,Philips,1881,3127
+P0782,Air Fryer,Home & Kitchen,Nike,3125,3483
+P0783,Shoes,Fashion,Mamaearth,1029,1447
+P0784,Laptop,Electronics,Philips,2805,2915
+P0785,Biography,Books,Samsung,584,2409
+P0786,Body Lotion,Beauty,Philips,423,1121
+P0787,Perfume,Beauty,Mamaearth,1241,2442
+P0788,Smartphone,Electronics,Prestige,4098,4940
+P0789,Smartphone,Electronics,Samsung,542,1658
+P0790,Shoes,Fashion,Adidas,2673,3367
+P0791,SQL Book,Books,Mamaearth,457,1456
+P0792,Air Fryer,Home & Kitchen,Mamaearth,495,1094
+P0793,Mixer,Home & Kitchen,Penguin,3486,5481
+P0794,Biography,Books,Prestige,1009,1305
+P0795,Shoes,Fashion,Philips,1599,3476
+P0796,Vacuum Cleaner,Home & Kitchen,Nike,1143,2818
+P0797,Novel,Books,Samsung,4515,5396
+P0798,Perfume,Beauty,Philips,2712,3275
+P0799,Body Lotion,Beauty,Adidas,522,1317
+P0800,Kurta,Fashion,Apple,3943,4084
+P0801,Novel,Books,Penguin,808,2721
+P0802,Laptop,Electronics,Adidas,2424,3987
+P0803,Laptop,Electronics,Adidas,1486,3083
+P0804,SQL Book,Books,Apple,2221,3013
+P0805,SQL Book,Books,Mamaearth,1746,3160
+P0806,Data Science Book,Books,Penguin,2725,3920
+P0807,Perfume,Beauty,Boat,1989,2212
+P0808,SQL Book,Books,Prestige,3423,4651
+P0809,Body Lotion,Beauty,Philips,3968,5319
+P0810,Shoes,Fashion,Samsung,2205,3108
+P0811,Smart TV,Electronics,Mamaearth,3925,4580
+P0812,Smart TV,Electronics,Nike,3551,4294
+P0813,Novel,Books,Adidas,787,1757
+P0814,Data Science Book,Books,Nike,3143,3648
+P0815,Face Wash,Beauty,Philips,4050,5112
+P0816,Lipstick,Beauty,Puma,1407,3200
+P0817,Body Lotion,Beauty,Nike,1096,2877
+P0818,Kurta,Fashion,Penguin,969,2649
+P0819,Face Wash,Beauty,Boat,4691,6139
+P0820,Shoes,Fashion,Penguin,4723,6193
+P0821,Perfume,Beauty,Apple,1914,3224
+P0822,Smart Watch,Electronics,Samsung,2606,3960
+P0823,Biography,Books,Adidas,2662,2913
+P0824,Novel,Books,Prestige,1870,2573
+P0825,Jacket,Fashion,Adidas,4997,6104
+P0826,Python Book,Books,Nike,3696,5318
+P0827,Laptop,Electronics,Penguin,786,1528
+P0828,Perfume,Beauty,Nike,4555,6004
+P0829,Cookware Set,Home & Kitchen,Mamaearth,1431,2691
+P0830,Vacuum Cleaner,Home & Kitchen,Mamaearth,2025,2834
+P0831,Vacuum Cleaner,Home & Kitchen,Prestige,3747,5175
+P0832,Shampoo,Beauty,Adidas,711,1719
+P0833,Jeans,Fashion,Prestige,427,1427
+P0834,Laptop,Electronics,Puma,1675,3362
+P0835,Body Lotion,Beauty,Samsung,3116,4678
+P0836,Biography,Books,Puma,2044,3391
+P0837,Mixer,Home & Kitchen,Nike,2841,4438
+P0838,Biography,Books,Adidas,4471,5663
+P0839,Smartphone,Electronics,Prestige,3255,4067
+P0840,Perfume,Beauty,Puma,3992,5350
+P0841,Biography,Books,Philips,3594,4650
+P0842,Kurta,Fashion,Apple,1311,2929
+P0843,SQL Book,Books,Penguin,2554,2878
+P0844,Kurta,Fashion,Prestige,4435,5082
+P0845,Smartphone,Electronics,Prestige,4616,5095
+P0846,Cookware Set,Home & Kitchen,Penguin,1947,2833
+P0847,Lipstick,Beauty,Samsung,3906,4517
+P0848,Mixer,Home & Kitchen,Adidas,4224,4993
+P0849,Biography,Books,Boat,4181,5660
+P0850,Perfume,Beauty,Prestige,868,1885
+P0851,Face Wash,Beauty,Apple,2418,2733
+P0852,Shampoo,Beauty,Mamaearth,2251,4250
+P0853,Perfume,Beauty,Prestige,201,2158
+P0854,Data Science Book,Books,Mamaearth,3779,4421
+P0855,SQL Book,Books,Prestige,4002,4857
+P0856,Python Book,Books,Nike,1768,2898
+P0857,Smart Watch,Electronics,Prestige,4126,5393
+P0858,Biography,Books,Puma,3710,5460
+P0859,Lipstick,Beauty,Mamaearth,2336,3053
+P0860,Novel,Books,Philips,908,2457
+P0861,Python Book,Books,Penguin,4413,6172
+P0862,Laptop,Electronics,Mamaearth,3507,3861
+P0863,Novel,Books,Prestige,3479,4015
+P0864,Smart TV,Electronics,Samsung,2720,3412
+P0865,Smart Watch,Electronics,Prestige,2205,3615
+P0866,Novel,Books,Apple,4646,6351
+P0867,Data Science Book,Books,Philips,1470,2887
+P0868,Cookware Set,Home & Kitchen,Mamaearth,1181,2930
+P0869,Jacket,Fashion,Penguin,2420,3278
+P0870,Body Lotion,Beauty,Boat,3737,5125
+P0871,Data Science Book,Books,Nike,3726,5493
+P0872,Vacuum Cleaner,Home & Kitchen,Penguin,419,889
+P0873,Jeans,Fashion,Samsung,2245,2449
+P0874,Biography,Books,Adidas,4142,5806
+P0875,Jacket,Fashion,Mamaearth,1830,2258
+P0876,Python Book,Books,Prestige,1946,2208
+P0877,Headphones,Electronics,Philips,1951,2759
+P0878,Smart TV,Electronics,Samsung,1244,1506
+P0879,Smart TV,Electronics,Boat,4601,5443
+P0880,Body Lotion,Beauty,Prestige,477,1321
+P0881,Face Wash,Beauty,Mamaearth,2021,4014
+P0882,Vacuum Cleaner,Home & Kitchen,Penguin,2155,2880
+P0883,Kurta,Fashion,Penguin,2846,4715
+P0884,Shoes,Fashion,Adidas,3639,4467
+P0885,Jacket,Fashion,Boat,3603,4581
+P0886,Jeans,Fashion,Philips,4261,5934
+P0887,T-Shirt,Fashion,Apple,846,1341
+P0888,Air Fryer,Home & Kitchen,Boat,2474,3280
+P0889,Kurta,Fashion,Boat,526,1056
+P0890,Smart Watch,Electronics,Mamaearth,2807,3512
+P0891,Face Wash,Beauty,Prestige,3081,5057
+P0892,Data Science Book,Books,Boat,887,1890
+P0893,T-Shirt,Fashion,Prestige,2474,3896
+P0894,Headphones,Electronics,Nike,4564,5086
+P0895,Jacket,Fashion,Boat,3659,4920
+P0896,Mixer,Home & Kitchen,Nike,2852,3911
+P0897,Laptop,Electronics,Mamaearth,2616,3230
+P0898,T-Shirt,Fashion,Samsung,1119,1376
+P0899,Smart TV,Electronics,Boat,3963,5523
+P0900,Cookware Set,Home & Kitchen,Apple,1823,2259
+P0901,Smart Watch,Electronics,Penguin,4606,4960
+P0902,SQL Book,Books,Nike,2287,3829
+P0903,Shoes,Fashion,Apple,2253,2450
+P0904,Shoes,Fashion,Penguin,4690,6548
+P0905,Body Lotion,Beauty,Nike,2851,4306
+P0906,Mixer,Home & Kitchen,Puma,442,1452
+P0907,Air Fryer,Home & Kitchen,Apple,4544,6539
+P0908,Air Fryer,Home & Kitchen,Prestige,3531,3993
+P0909,Jeans,Fashion,Samsung,4004,5897
+P0910,SQL Book,Books,Nike,3236,5172
+P0911,Face Wash,Beauty,Penguin,372,1475
+P0912,Laptop,Electronics,Nike,440,617
+P0913,Smart Watch,Electronics,Samsung,2936,4847
+P0914,Lipstick,Beauty,Penguin,3630,4432
+P0915,Perfume,Beauty,Puma,3300,3840
+P0916,Water Bottle,Home & Kitchen,Penguin,1576,3196
+P0917,Kurta,Fashion,Samsung,4870,5443
+P0918,Novel,Books,Nike,398,732
+P0919,Shampoo,Beauty,Nike,4162,5338
+P0920,Novel,Books,Prestige,3686,4480
+P0921,Python Book,Books,Philips,4036,4583
+P0922,Air Fryer,Home & Kitchen,Mamaearth,4898,5089
+P0923,Python Book,Books,Philips,1141,1479
+P0924,Kurta,Fashion,Penguin,1398,2519
+P0925,Perfume,Beauty,Philips,1161,1945
+P0926,Body Lotion,Beauty,Adidas,3245,3799
+P0927,Novel,Books,Penguin,4431,6246
+P0928,Cookware Set,Home & Kitchen,Nike,1913,3377
+P0929,Cookware Set,Home & Kitchen,Adidas,1080,1798
+P0930,Lipstick,Beauty,Penguin,3703,4477
+P0931,Laptop,Electronics,Adidas,2755,3468
+P0932,Novel,Books,Samsung,350,671
+P0933,T-Shirt,Fashion,Mamaearth,855,1045
+P0934,Perfume,Beauty,Boat,4419,4584
+P0935,Body Lotion,Beauty,Adidas,1327,1741
+P0936,Smart Watch,Electronics,Boat,4350,4716
+P0937,Cookware Set,Home & Kitchen,Nike,1270,2106
+P0938,Mixer,Home & Kitchen,Prestige,1341,2020
+P0939,Laptop,Electronics,Samsung,4720,5197
+P0940,Body Lotion,Beauty,Apple,2813,4301
+P0941,Smartphone,Electronics,Adidas,1217,1524
+P0942,Air Fryer,Home & Kitchen,Mamaearth,4523,5587
+P0943,T-Shirt,Fashion,Samsung,4919,5230
+P0944,Water Bottle,Home & Kitchen,Boat,4497,5060
+P0945,Novel,Books,Boat,3062,3735
+P0946,Novel,Books,Adidas,760,1843
+P0947,Perfume,Beauty,Mamaearth,4167,4445
+P0948,Jeans,Fashion,Adidas,1185,2210
+P0949,Lipstick,Beauty,Prestige,4450,4550
+P0950,Cookware Set,Home & Kitchen,Philips,2597,2893
+P0951,Headphones,Electronics,Samsung,2344,4328
+P0952,Smart Watch,Electronics,Boat,4205,5397
+P0953,T-Shirt,Fashion,Apple,2610,3649
+P0954,Perfume,Beauty,Apple,3027,3760
+P0955,Biography,Books,Prestige,797,2670
+P0956,Biography,Books,Apple,3647,4723
+P0957,Water Bottle,Home & Kitchen,Adidas,4929,6384
+P0958,Water Bottle,Home & Kitchen,Boat,1859,2476
+P0959,T-Shirt,Fashion,Boat,1446,2806
+P0960,Face Wash,Beauty,Prestige,807,1116
+P0961,Smartphone,Electronics,Puma,3989,4666
+P0962,Water Bottle,Home & Kitchen,Puma,1064,2415
+P0963,Shoes,Fashion,Apple,3022,4124
+P0964,Lipstick,Beauty,Mamaearth,3712,4056
+P0965,Data Science Book,Books,Adidas,2682,2911
+P0966,Kurta,Fashion,Puma,1935,3909
+P0967,Mixer,Home & Kitchen,Samsung,1621,1779
+P0968,Face Wash,Beauty,Samsung,2187,2977
+P0969,Perfume,Beauty,Adidas,1857,3464
+P0970,SQL Book,Books,Penguin,4860,6842
+P0971,Air Fryer,Home & Kitchen,Nike,4077,4857
+P0972,Vacuum Cleaner,Home & Kitchen,Nike,861,1243
+P0973,Vacuum Cleaner,Home & Kitchen,Apple,4596,5003
+P0974,Novel,Books,Samsung,1177,1968
+P0975,Biography,Books,Philips,3750,4187
+P0976,Jacket,Fashion,Boat,4399,5266
+P0977,Smart Watch,Electronics,Boat,252,986
+P0978,Shampoo,Beauty,Boat,3201,3836
+P0979,Perfume,Beauty,Nike,2502,3237
+P0980,Biography,Books,Mamaearth,3019,4161
+P0981,Smart TV,Electronics,Prestige,760,1691
+P0982,Mixer,Home & Kitchen,Boat,765,1504
+P0983,Perfume,Beauty,Samsung,2097,2429
+P0984,Mixer,Home & Kitchen,Puma,3793,3976
+P0985,Jacket,Fashion,Boat,885,2093
+P0986,Python Book,Books,Adidas,4676,5516
+P0987,Python Book,Books,Philips,2822,3686
+P0988,Python Book,Books,Nike,415,1184
+P0989,Smart TV,Electronics,Apple,1954,3870
+P0990,Mixer,Home & Kitchen,Adidas,3820,5286
+P0991,SQL Book,Books,Nike,1131,1689
+P0992,Jacket,Fashion,Boat,1756,3358
+P0993,Python Book,Books,Nike,4646,5409
+P0994,Jeans,Fashion,Puma,1921,2041
+P0995,T-Shirt,Fashion,Penguin,691,1187
+P0996,Lipstick,Beauty,Mamaearth,2014,3819
+P0997,Shoes,Fashion,Adidas,4912,5858
+P0998,Body Lotion,Beauty,Adidas,217,1814
+P0999,Shoes,Fashion,Samsung,2423,4295
+P1000,Biography,Books,Prestige,542,892
